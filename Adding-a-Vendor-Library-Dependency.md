@@ -19,6 +19,6 @@ The `-S`(capital S) flag will install _and add_ it to the dependency list in the
 
 ### Utilize it in Your Project
 
-1. CSS/SCSS : Go to `assets/components/{{package_handle}}/` - .css / .scss paths and add to - **`assets/stylesheets/application.scss`**
-1. JS : Go to `assets/components/{{package_handle}}/`  - .js path and add to - `gulp/config.js` in the vendor array towards the bottom.
+1. CSS/SCSS : Go to `assets/vendor/{{package_handle}}/` - .css / .scss paths and add to - **`assets/stylesheets/application.scss`**
+1. JS : Go to `assets/vendor/{{package_handle}}/`  - .js path and add to - `gulpfile.js` in the paths.vendorScripts  array (after all the various requires that get gulp set up).
 1. Restart Gulp: in terminal -  `ctrl+c` - then `gulp`
