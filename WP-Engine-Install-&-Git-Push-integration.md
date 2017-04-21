@@ -15,18 +15,15 @@ Before getting started with Git Push integration, make sure you have done the fo
 You should be connected in 10 minutes. Following command confirms connectivity : 
 ```
 $ ssh git@git.wpengine.com info
-
 ```
 
 ### Add Staging & Production Environments
 ```
 $ git remote add production git@git.wpengine.com:production/sitename.git
 $ git remote add staging git@git.wpengine.com:staging/sitename.git
-
 ```
 If you accidentally screw up a Git remote URL, you can remove the remote and start again:
 ```
 $ git remote rm production
-
 ```
 
