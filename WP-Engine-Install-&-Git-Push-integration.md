@@ -13,7 +13,7 @@ Before getting started with Git Push integration, make sure you have done the fo
 3. Add username & SSH key to provided fields & click "Add Developer"
 
 You should be connected in 10 minutes. Following command confirms connectivity : 
-`$ ssh git@git.wpengine.com info`
+    `$ ssh git@git.wpengine.com info`
 
 ### Add Staging & Production Environments
     `
