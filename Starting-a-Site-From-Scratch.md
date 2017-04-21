@@ -25,11 +25,11 @@ cd wp-content/themes
 mv tmbr example
 ```
 
-4) Remove our .git folder and make our new repository locally
+4) Remove our .git folder from /html/ and make our new repository locally
 
 ```
-rm -rf .git
 cd ../..
+rm -rf .git
 git init
 ```
 
